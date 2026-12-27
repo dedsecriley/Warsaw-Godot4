@@ -1,6 +1,7 @@
 extends Node3D
 
 const DevDiagnosticOverlayScript = preload("res://scripts/ui/dev_diagnostic_overlay.gd")
+const AssetBrowserPanelScript = preload("res://scripts/ui/asset_browser_panel.gd")
 
 var wilhelm: WilhelmController
 var duel_controller: PoliceDuelController
@@ -415,6 +416,10 @@ func _build_clean_hud() -> void:
 	dev_overlay = DevDiagnosticOverlayScript.new()
 	dev_overlay.bind_player(wilhelm)
 	canvas.add_child(dev_overlay)
+
+	# Toggleable Internal Asset Browser (F4, hidden by default)
+	var asset_browser := AssetBrowserPanelScript.new()
+	canvas.add_child(asset_browser)
 
 func _on_weapon_changed(wname: String, _grip: int) -> void:
 	if hud_weapon:

@@ -1,0 +1,35 @@
+{
+  "id": "mat_aerial_mud_1",
+  "assetId": "aerial_mud_1",
+  "provider": "polyhaven",
+  "license": "CC0-1.0",
+  "sourceUrl": "https://polyhaven.com/a/aerial_mud_1",
+  "resolution": "1k",
+  "maps": {
+    "Diffuse": {
+      "resPath": "res://assets/factory/materials/aerial_mud_1/aerial_mud_1_Diffuse.jpg",
+      "bytes": 486547,
+      "sha256": "7eb832bde081b6729d36920e99a94316d2323b7d155447b4c3ae1192940612b4"
+    },
+    "nor_gl": {
+      "resPath": "res://assets/factory/materials/aerial_mud_1/aerial_mud_1_nor_gl.jpg",
+      "bytes": 871742,
+      "sha256": "dbefc6e9ca6b034f93e909f5ee79443a4ae8674c61ce6c3a69ef2352f0d485cb"
+    },
+    "Rough": {
+      "resPath": "res://assets/factory/materials/aerial_mud_1/aerial_mud_1_Rough.jpg",
+      "bytes": 313179,
+      "sha256": "92b76a3ea2990bb80ea24caceb7ee4f0eef697730f8740893d40b44f5217855d"
+    },
+    "arm": {
+      "resPath": "res://assets/factory/materials/aerial_mud_1/aerial_mud_1_arm.jpg",
+      "bytes": 189991,
+      "sha256": "35e32fcf4903748061d38139f43722dc7dcffc6a75f03f8b844ff65b9b3cf951"
+    },
+    "AO": {
+      "resPath": "res://assets/factory/materials/aerial_mud_1/aerial_mud_1_AO.jpg",
+      "bytes": 422821,
+      "sha256": "f3311f4891b981980a5ae341cdc491a5591a3535b747de40748050aaa6d7eca6"
+    }
+  }
+}

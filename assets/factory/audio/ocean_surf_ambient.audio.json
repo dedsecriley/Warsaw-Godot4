@@ -1,0 +1,13 @@
+{
+  "resPath": "res://assets/factory/audio/ocean_surf_ambient.ogg",
+  "category": "audio_environment",
+  "license": "CC0-1.0 (Procedural Studio Audio)",
+  "source": "Warsaw Audio Pipeline (Node DSP + FFmpeg 9.1)",
+  "codec": "vorbis",
+  "sampleRate": 44100,
+  "channels": 1,
+  "durationSec": 4,
+  "normalized": true,
+  "loopable": true,
+  "qualityRating": "procedural_studio_sfx"
+}

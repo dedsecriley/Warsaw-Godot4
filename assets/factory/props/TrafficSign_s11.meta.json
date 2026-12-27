@@ -1,0 +1,16 @@
+{
+  "category": "traffic_sign",
+  "seed": 11,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\props\\TrafficSign_s11.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (traffic_sign, seed=11)",
+  "triangleCount": 48,
+  "dimensionsMeters": {
+    "x": 0.72,
+    "y": 2.71,
+    "z": 0.115
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

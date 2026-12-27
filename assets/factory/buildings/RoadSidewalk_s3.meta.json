@@ -1,0 +1,16 @@
+{
+  "category": "road_sidewalk",
+  "seed": 3,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\buildings\\RoadSidewalk_s3.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (road_sidewalk, seed=3)",
+  "triangleCount": 48,
+  "dimensionsMeters": {
+    "x": 12.4,
+    "y": 0.32,
+    "z": 10.952
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

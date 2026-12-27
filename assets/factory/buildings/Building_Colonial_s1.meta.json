@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "seed": 1,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\buildings\\Building_Colonial_s1.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (building, seed=1)",
+  "triangleCount": 156,
+  "dimensionsMeters": {
+    "x": 8.803,
+    "y": 6.675,
+    "z": 10.344
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

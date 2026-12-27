@@ -1,0 +1,13 @@
+{
+  "resPath": "res://assets/factory/audio/punch_impact_heavy.ogg",
+  "category": "audio_combat",
+  "license": "CC0-1.0 (Procedural Studio Audio)",
+  "source": "Warsaw Audio Pipeline (Node DSP + FFmpeg 9.1)",
+  "codec": "vorbis",
+  "sampleRate": 44100,
+  "channels": 1,
+  "durationSec": 0.42,
+  "normalized": true,
+  "loopable": false,
+  "qualityRating": "procedural_studio_sfx"
+}

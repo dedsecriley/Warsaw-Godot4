@@ -1,0 +1,13 @@
+{
+  "resPath": "res://assets/factory/audio/engine_idle_sedan.ogg",
+  "category": "audio_vehicle",
+  "license": "CC0-1.0 (Procedural Studio Audio)",
+  "source": "Warsaw Audio Pipeline (Node DSP + FFmpeg 9.1)",
+  "codec": "vorbis",
+  "sampleRate": 44100,
+  "channels": 1,
+  "durationSec": 2,
+  "normalized": true,
+  "loopable": true,
+  "qualityRating": "procedural_studio_sfx"
+}

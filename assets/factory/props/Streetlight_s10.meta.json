@@ -1,0 +1,16 @@
+{
+  "category": "streetlight",
+  "seed": 10,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\props\\Streetlight_s10.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (streetlight, seed=10)",
+  "triangleCount": 124,
+  "dimensionsMeters": {
+    "x": 1.88,
+    "y": 5.9,
+    "z": 0.32
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

@@ -137,11 +137,11 @@ func _init() -> void:
 	assert(parsed is Dictionary, "ASSET_REGISTRY.json must parse as Dictionary")
 	var registry: Dictionary = parsed
 	var assets_list: Array = registry.get("assets", [])
-	assert(assets_list.size() == 23, "ASSET_REGISTRY.json must contain all 23 imported assets")
+	assert(assets_list.size() >= 45, "ASSET_REGISTRY.json must contain >= 45 imported assets (got %d)" % assets_list.size())
 	for entry in assets_list:
 		assert(entry.get("importStatus", "") == "imported_ok", "Asset must be imported_ok: %s" % entry.get("id", ""))
 		assert(FileAccess.file_exists(entry.get("resPath", "")), "Asset file must exist: %s" % entry.get("resPath", ""))
-	print("PASS [9/10]: ASSET_REGISTRY.json validated (%d/23 assets exist & imported_ok)" % assets_list.size())
+	print("PASS [9/11]: ASSET_REGISTRY.json validated (%d/%d assets exist & imported_ok)" % [assets_list.size(), assets_list.size()])
 
 	# 10. Verify DevDiagnosticOverlay starts hidden and formats diagnostics cleanly
 	var overlay_script := load("res://scripts/ui/dev_diagnostic_overlay.gd")
@@ -150,6 +150,28 @@ func _init() -> void:
 	var diag_text: String = overlay.build_diagnostic_text()
 	assert(diag_text.contains("WARSAW DEV DIAGNOSTICS"), "Diagnostic text must include header")
 	overlay.free()
-	print("PASS [10/10]: DevDiagnosticOverlay hidden by default & renders diagnostics cleanly")
+	print("PASS [10/11]: DevDiagnosticOverlay hidden by default & renders diagnostics cleanly")
+
+	# 11. Verify AssetBrowserPanel (F4) & AssetFactoryTest.tscn load all 22 factory deliverables
+	var browser_script := load("res://scripts/ui/asset_browser_panel.gd")
+	var browser = browser_script.new()
+	assert(not browser.visible, "AssetBrowserPanel must be hidden by default")
+	browser.reload_registry()
+	assert(browser.get_asset_count() >= 45, "AssetBrowserPanel must load >= 45 assets")
+	browser.free()
+
+	var showcase_scene := load("res://scenes/AssetFactoryTest.tscn") as PackedScene
+	assert(showcase_scene != null, "AssetFactoryTest.tscn must load cleanly")
+	var showcase = showcase_scene.instantiate()
+	showcase._spawn_factory_showcase()
+	var lc: Dictionary = showcase.loaded_counts
+	assert(int(lc["characters"]) == 1, "Showcase must load 1 character")
+	assert(int(lc["vehicles"]) == 1, "Showcase must load 1 vehicle")
+	assert(int(lc["buildings"]) == 5, "Showcase must load 5 modular building components")
+	assert(int(lc["props"]) == 5, "Showcase must load 5 environmental props")
+	assert(int(lc["materials"]) == 5, "Showcase must load 5 Poly Haven PBR materials")
+	assert(int(lc["audio"]) == 5, "Showcase must load 5 FFmpeg-normalized OGG SFX")
+	showcase.free()
+	print("PASS [11/11]: AssetBrowserPanel (F4) & AssetFactoryTest.tscn verified (1 char, 1 veh, 5 bldg, 5 prop, 5 mat, 5 audio)")
 
 	quit(0)

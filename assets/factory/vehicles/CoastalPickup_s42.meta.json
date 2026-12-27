@@ -1,0 +1,16 @@
+{
+  "category": "vehicle",
+  "seed": 42,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\vehicles\\CoastalPickup_s42.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (vehicle, seed=42)",
+  "triangleCount": 300,
+  "dimensionsMeters": {
+    "x": 2.18,
+    "y": 1.56,
+    "z": 4.74
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

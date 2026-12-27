@@ -1,0 +1,35 @@
+{
+  "id": "mat_aerial_asphalt_01",
+  "assetId": "aerial_asphalt_01",
+  "provider": "polyhaven",
+  "license": "CC0-1.0",
+  "sourceUrl": "https://polyhaven.com/a/aerial_asphalt_01",
+  "resolution": "1k",
+  "maps": {
+    "Diffuse": {
+      "resPath": "res://assets/factory/materials/aerial_asphalt_01/aerial_asphalt_01_Diffuse.jpg",
+      "bytes": 635143,
+      "sha256": "28bfd71288b364f825e0feb750e487410422d80bf3c31d32da01cae3bf085b58"
+    },
+    "nor_gl": {
+      "resPath": "res://assets/factory/materials/aerial_asphalt_01/aerial_asphalt_01_nor_gl.jpg",
+      "bytes": 560227,
+      "sha256": "7a58cb4460f75b66359b8e19bc92585554a79c2b0009e2b9e21eccac0a58d3f6"
+    },
+    "Rough": {
+      "resPath": "res://assets/factory/materials/aerial_asphalt_01/aerial_asphalt_01_Rough.jpg",
+      "bytes": 312445,
+      "sha256": "19ca745417e36a1cd1114411801933b3144a351d1409d0d9caa1046b9a20c0ec"
+    },
+    "arm": {
+      "resPath": "res://assets/factory/materials/aerial_asphalt_01/aerial_asphalt_01_arm.jpg",
+      "bytes": 166656,
+      "sha256": "95eb82c215b9a3e24cc637a7f1ad514a45d6e188d2c121f5a38315ddff03fbf6"
+    },
+    "AO": {
+      "resPath": "res://assets/factory/materials/aerial_asphalt_01/aerial_asphalt_01_AO.jpg",
+      "bytes": 438015,
+      "sha256": "ae9b2fa67fae3c8e0cac4d6927dd3cae2f0cc25ceb497e2a464a0b49b421a1a5"
+    }
+  }
+}

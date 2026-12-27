@@ -1,0 +1,16 @@
+{
+  "category": "tropical_vegetation",
+  "seed": 12,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\props\\TropicalPalm_s12.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (tropical_vegetation, seed=12)",
+  "triangleCount": 336,
+  "dimensionsMeters": {
+    "x": 5.159,
+    "y": 5.811,
+    "z": 5.243
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

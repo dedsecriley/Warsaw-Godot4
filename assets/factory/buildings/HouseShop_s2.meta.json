@@ -1,0 +1,16 @@
+{
+  "category": "house_shop",
+  "seed": 2,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\buildings\\HouseShop_s2.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (house_shop, seed=2)",
+  "triangleCount": 72,
+  "dimensionsMeters": {
+    "x": 8.221,
+    "y": 3.995,
+    "z": 8.759
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

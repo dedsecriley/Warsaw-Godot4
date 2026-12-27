@@ -1,0 +1,16 @@
+{
+  "category": "modular_interior",
+  "seed": 5,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\buildings\\ModularInterior_s5.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (modular_interior, seed=5)",
+  "triangleCount": 72,
+  "dimensionsMeters": {
+    "x": 4.01,
+    "y": 3.08,
+    "z": 4.02
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

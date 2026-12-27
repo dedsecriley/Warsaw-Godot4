@@ -1,0 +1,31 @@
+{
+  "variant": "police_blue",
+  "label": "Fuerza Publica Officer (Costa Rica)",
+  "sourceRig": "Character_Soldier.gltf",
+  "license": "CC0-1.0 (Derived from Quaternius CC0 Rig)",
+  "boneCount": 43,
+  "animationCount": 17,
+  "animations": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Shoot",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Shoot",
+    "Walk",
+    "Walk_Shoot",
+    "Wave",
+    "Yes"
+  ],
+  "triangleCount": 20805,
+  "skeletonCompatibleWithWilhelm": true,
+  "qualityRating": "rigged_cc0_variant",
+  "replacementStatus": "PRODUCTION_RIGGED"
+}

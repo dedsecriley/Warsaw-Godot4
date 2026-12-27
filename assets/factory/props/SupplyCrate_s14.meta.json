@@ -1,0 +1,16 @@
+{
+  "category": "env_prop",
+  "seed": 14,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\props\\SupplyCrate_s14.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (env_prop, seed=14)",
+  "triangleCount": 36,
+  "dimensionsMeters": {
+    "x": 0.922,
+    "y": 0.882,
+    "z": 0.922
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

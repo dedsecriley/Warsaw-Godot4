@@ -1,0 +1,16 @@
+{
+  "category": "door_window",
+  "seed": 4,
+  "output": "C:\\Users\\comet\\Documents\\Antigravity masterwork\\WarsawGodot4\\assets\\factory\\buildings\\DoorWindow_s4.glb",
+  "license": "CC0-1.0 (Procedural Studio Asset)",
+  "source": "Blender 5.3 Procedural Generator (door_window, seed=4)",
+  "triangleCount": 60,
+  "dimensionsMeters": {
+    "x": 1.28,
+    "y": 2.28,
+    "z": 0.2
+  },
+  "collision": "simplified_colonly_proxy",
+  "qualityRating": "procedural_modular",
+  "replacementStatus": "PRODUCTION_PROCEDURAL"
+}

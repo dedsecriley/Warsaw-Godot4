@@ -1,0 +1,35 @@
+{
+  "id": "mat_aerial_beach_01",
+  "assetId": "aerial_beach_01",
+  "provider": "polyhaven",
+  "license": "CC0-1.0",
+  "sourceUrl": "https://polyhaven.com/a/aerial_beach_01",
+  "resolution": "1k",
+  "maps": {
+    "Diffuse": {
+      "resPath": "res://assets/factory/materials/aerial_beach_01/aerial_beach_01_Diffuse.jpg",
+      "bytes": 115382,
+      "sha256": "5b849983d08fda1c6d28b95b55851c2227697598721b25ff2b85e57cf8b04fc4"
+    },
+    "nor_gl": {
+      "resPath": "res://assets/factory/materials/aerial_beach_01/aerial_beach_01_nor_gl.jpg",
+      "bytes": 262878,
+      "sha256": "0133712fbe5de7389948150a6900a687707b93df4e6652b531b6e317b49737b3"
+    },
+    "Rough": {
+      "resPath": "res://assets/factory/materials/aerial_beach_01/aerial_beach_01_Rough.jpg",
+      "bytes": 155774,
+      "sha256": "1c5ed28fc47821fea601da5f8793462fc1aebe009ea72c272b9c32ce5eb27ccf"
+    },
+    "arm": {
+      "resPath": "res://assets/factory/materials/aerial_beach_01/aerial_beach_01_arm.jpg",
+      "bytes": 190262,
+      "sha256": "6e4b9f37e825035b375f0b46e4da2fdc91ca40750e05f47eeb22ed9946d56339"
+    },
+    "AO": {
+      "resPath": "res://assets/factory/materials/aerial_beach_01/aerial_beach_01_AO.jpg",
+      "bytes": 289503,
+      "sha256": "5a814b7486c2e7fab80f905ba041d0af07879377578d6c47ec379a24e9ecdb6b"
+    }
+  }
+}

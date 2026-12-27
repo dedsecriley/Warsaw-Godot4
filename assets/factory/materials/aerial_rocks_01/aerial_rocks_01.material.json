@@ -1,0 +1,35 @@
+{
+  "id": "mat_aerial_rocks_01",
+  "assetId": "aerial_rocks_01",
+  "provider": "polyhaven",
+  "license": "CC0-1.0",
+  "sourceUrl": "https://polyhaven.com/a/aerial_rocks_01",
+  "resolution": "1k",
+  "maps": {
+    "Diffuse": {
+      "resPath": "res://assets/factory/materials/aerial_rocks_01/aerial_rocks_01_Diffuse.jpg",
+      "bytes": 812635,
+      "sha256": "0f184f4a1da57342d240086b5abfb804bb129bc649024c9546b054bb918264b7"
+    },
+    "nor_gl": {
+      "resPath": "res://assets/factory/materials/aerial_rocks_01/aerial_rocks_01_nor_gl.jpg",
+      "bytes": 1454589,
+      "sha256": "641120d07a70d7bb04032defae96e2b549edfa0e59d73c80a32668e432dc0beb"
+    },
+    "Rough": {
+      "resPath": "res://assets/factory/materials/aerial_rocks_01/aerial_rocks_01_Rough.jpg",
+      "bytes": 423974,
+      "sha256": "165a51a04c35cef89151f1e5766615bf10cd4397eb46ff547868b5f3c2a3311f"
+    },
+    "arm": {
+      "resPath": "res://assets/factory/materials/aerial_rocks_01/aerial_rocks_01_arm.jpg",
+      "bytes": 227084,
+      "sha256": "c04f04117751490b53ad2b9efa50fa861c74e6aa33ff6df6c21f34bd92567eb2"
+    },
+    "AO": {
+      "resPath": "res://assets/factory/materials/aerial_rocks_01/aerial_rocks_01_AO.jpg",
+      "bytes": 404895,
+      "sha256": "b2d3435a518a2fd1111bb6ba7d83c54462cf5a8ad0baf6576ddda0d75a18ee6e"
+    }
+  }
+}
