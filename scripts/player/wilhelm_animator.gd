@@ -38,7 +38,7 @@ var _foot_offset_y: float = 0.0
 var _expr_timer: float = 0.0
 var _ragdoll_sim: PhysicalBoneSimulator3D
 
-func setup_character(scene_path: String = "res://assets/characters/Character_Soldier.gltf") -> bool:
+func setup_character(scene_path: String = "res://assets/factory/characters/Wilhelm_Hero.glb") -> bool:
 	var scene_res := load(scene_path) as PackedScene
 	if scene_res == null:
 		return false
@@ -135,15 +135,22 @@ func _build_animation_tree() -> void:
 	var state_clip_map := {
 		"Idle": "Idle",
 		"Walk": "Walk",
-		"Jog": "Walk",
+		"Jog": "Jog",
 		"Run": "Run",
+		"Strafe_Left": "Strafe_Left",
+		"Strafe_Right": "Strafe_Right",
+		"Turn_Left": "Turn_Left",
+		"Turn_Right": "Turn_Right",
 		"Crouch": "Duck",
 		"Jump": "Jump",
 		"Fall": "Jump_Idle",
 		"Land": "Jump_Land",
-		"Swim": "Jump_Idle",
-		"Vault": "Jump",
+		"Climb": "Climb",
+		"Vault": "Vault",
+		"Swim": "Swim",
 		"Interact": "Wave",
+		"Vehicle_Enter": "Vehicle_Enter",
+		"Vehicle_Exit": "Vehicle_Exit",
 		"Combat": "Punch",
 		"Death": "Death",
 	}

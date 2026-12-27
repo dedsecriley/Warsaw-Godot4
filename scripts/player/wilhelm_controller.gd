@@ -98,7 +98,7 @@ func _ready() -> void:
 
 func _load_rigged_character() -> void:
 	if animator.model_root == null:
-		animator.setup_character("res://assets/characters/Character_Soldier.gltf")
+		animator.setup_character("res://assets/factory/characters/Wilhelm_Hero.glb")
 
 func equip_weapon_slot(slot: int) -> void:
 	current_weapon_slot = clampi(slot, 1, 3)
@@ -128,6 +128,14 @@ func set_in_water(in_water: bool, surface_y: float = 0.0) -> void:
 	water_surface_y = surface_y
 	if in_water and is_crouching:
 		_set_crouch(false)
+
+func trigger_vehicle_enter() -> void:
+	animator.trigger_one_shot("Vehicle_Enter")
+	animator.set_facial_expression("focused")
+
+func trigger_vehicle_exit() -> void:
+	animator.trigger_one_shot("Vehicle_Exit")
+	animator.set_facial_expression("neutral")
 
 func _unhandled_input(event: InputEvent) -> void:
 	input_handler.enabled = controls_enabled
@@ -188,7 +196,8 @@ func _try_vault_or_climb(move_dir: Vector3) -> bool:
 	_vault_end = Vector3(down_hit["position"].x, ledge_y + 0.06, down_hit["position"].z)
 	_vault_t = 0.0
 	stamina = maxf(0.0, stamina - 10.0)
-	animator.set_locomotion_state("Vault", current_grip != WeaponGrip.UNARMED, false, 0.016)
+	var traversal_state := "Climb" if height_diff > 1.15 else "Vault"
+	animator.set_locomotion_state(traversal_state, current_grip != WeaponGrip.UNARMED, false, 0.016)
 	return true
 
 func _try_step_up(move_dir: Vector3, delta: float) -> void:
@@ -376,6 +385,8 @@ func _physics_process(delta: float) -> void:
 		anim_state = "Land"
 	elif is_crouching or _is_guarding:
 		anim_state = "Crouch"
+	elif camera_rig.is_aiming and absf(move_vec.x) > 0.35:
+		anim_state = "Strafe_Left" if move_vec.x < 0.0 else "Strafe_Right"
 	elif horiz_speed > 8.5:
 		anim_state = "Run"
 	elif horiz_speed > 4.2:

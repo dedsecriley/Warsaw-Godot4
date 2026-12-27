@@ -314,7 +314,7 @@ func _spawn_safehouse_standoff_and_police() -> void:
 	pcol.shape = pcap
 	pcol.position = Vector3(0, 0.9, 0)
 	police_officer.add_child(pcol)
-	var pres := load("res://assets/characters/Character_Hazmat.gltf") as PackedScene
+	var pres := load("res://assets/factory/characters/PoliceOfficer_CR.glb") as PackedScene
 	if pres != null:
 		var pm := pres.instantiate()
 		police_officer.add_child(pm)

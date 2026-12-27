@@ -2,8 +2,8 @@
   "godotVersion": "4.8.stable.official.6b1d9928d",
   "renderer": "forward_plus",
   "generatedAt": "2026-12-27T01:22:00.339Z",
-  "totalAssets": 45,
-  "importedCount": 45,
+  "totalAssets": 47,
+  "importedCount": 47,
   "assets": [
     {
       "id": "character_character_enemy",
@@ -779,7 +779,65 @@
       "collision": "n/a",
       "qualityRating": "procedural_studio_sfx",
       "replacementStatus": "PRODUCTION_AUDIO"
+    },
+    {
+      "id": "factory_char_wilhelm_hero",
+      "name": "Wilhelm_Hero",
+      "category": "character",
+      "resPath": "res://assets/factory/characters/Wilhelm_Hero.glb",
+      "source": "Quaternius CC0 43-bone Base Rig -> Blender 5.3 Autonomous Wilhelm Builder",
+      "license": "CC0-1.0",
+      "importStatus": "imported_ok",
+      "triangleCount": 20805,
+      "textureResolution": "material_pbr",
+      "animations": [
+        "Climb",
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Idle_Shoot",
+        "Jog",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Run_Gun",
+        "Run_Shoot",
+        "Strafe_Left",
+        "Strafe_Right",
+        "Swim",
+        "Turn_Left",
+        "Turn_Right",
+        "Vault",
+        "Vehicle_Enter",
+        "Vehicle_Exit",
+        "Walk",
+        "Walk_Shoot",
+        "Wave",
+        "Yes"
+      ],
+      "collision": "capsule_character_body + ragdoll_layer8",
+      "qualityRating": "semi_realistic_cc0_rig",
+      "replacementStatus": "PRODUCTION_RIGGED"
+    },
+    {
+      "id": "factory_char_wilhelm_hero_lod1",
+      "name": "Wilhelm_Hero_LOD1",
+      "category": "character",
+      "resPath": "res://assets/factory/characters/Wilhelm_Hero_LOD1.glb",
+      "source": "Quaternius CC0 43-bone Base Rig -> Blender 5.3 Autonomous Wilhelm Builder (LOD1 Decimated)",
+      "license": "CC0-1.0",
+      "importStatus": "imported_ok",
+      "triangleCount": 9986,
+      "textureResolution": "material_pbr",
+      "animations": [],
+      "collision": "lod_visual_only",
+      "qualityRating": "lod1_decimated",
+      "replacementStatus": "PRODUCTION_LOD1"
     }
   ],
-  "updatedAt": "2026-12-27T01:52:19.833Z"
+  "updatedAt": "2026-12-27T01:58:59.822Z"
 }

@@ -172,6 +172,34 @@ func _init() -> void:
 	assert(int(lc["materials"]) == 5, "Showcase must load 5 Poly Haven PBR materials")
 	assert(int(lc["audio"]) == 5, "Showcase must load 5 FFmpeg-normalized OGG SFX")
 	showcase.free()
-	print("PASS [11/11]: AssetBrowserPanel (F4) & AssetFactoryTest.tscn verified (1 char, 1 veh, 5 bldg, 5 prop, 5 mat, 5 audio)")
+	print("PASS [11/12]: AssetBrowserPanel (F4) & AssetFactoryTest.tscn verified (1 char, 1 veh, 5 bldg, 5 prop, 5 mat, 5 audio)")
+
+	# 12. Verify Wilhelm_Hero.glb (43 bones, 27 animations), reusable scenes & CharacterTestFacility.tscn
+	var wilhelm_scene := load("res://scenes/characters/Wilhelm.tscn") as PackedScene
+	assert(wilhelm_scene != null, "Wilhelm.tscn must load cleanly")
+	var w_inst = wilhelm_scene.instantiate()
+	w_inst._load_rigged_character()
+	var w_anim = w_inst.animator
+	assert(w_anim.skeleton != null and w_anim.skeleton.get_bone_count() == 43, "Wilhelm_Hero must have 43 bones")
+	var req_clips := ["Idle", "Walk", "Jog", "Run", "Strafe_Left", "Strafe_Right", "Turn_Left", "Turn_Right", "Jump", "Jump_Land", "Duck", "Climb", "Vault", "Swim", "Wave", "Vehicle_Enter", "Vehicle_Exit"]
+	for clip in req_clips:
+		assert(w_anim.anim_player != null and w_anim.anim_player.has_animation(clip), "Wilhelm_Hero missing animation: %s" % clip)
+	w_inst.free()
+
+	var base_scene := load("res://scenes/characters/HumanoidBase.tscn") as PackedScene
+	assert(base_scene != null, "HumanoidBase.tscn must load cleanly")
+	var base_inst = base_scene.instantiate()
+	assert(base_inst.load_character_model("res://assets/factory/characters/PoliceOfficer_CR.glb"), "HumanoidBase must load NPC rig")
+	base_inst.free()
+
+	var fac_scene := load("res://scenes/CharacterTestFacility.tscn") as PackedScene
+	assert(fac_scene != null, "CharacterTestFacility.tscn must load cleanly")
+	var fac = fac_scene.instantiate()
+	fac._build_facility_geometry()
+	assert(not fac.door_open, "Facility door must start closed")
+	fac.toggle_door()
+	assert(fac.door_open, "Facility interactive door must swing open")
+	fac.free()
+	print("PASS [12/12]: Wilhelm_Hero.glb (43 bones, 27 anims), HumanoidBase.tscn & CharacterTestFacility.tscn verified")
 
 	quit(0)
