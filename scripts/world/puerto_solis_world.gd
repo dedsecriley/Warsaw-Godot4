@@ -300,7 +300,9 @@ func _spawn_safehouse_standoff_and_police() -> void:
 		g.add_child(col)
 		var res := load("res://assets/characters/Character_Enemy.gltf") as PackedScene
 		if res != null:
-			g.add_child(res.instantiate())
+			var gm := res.instantiate()
+			_clean_npc_rig(gm, "Pistol")
+			g.add_child(gm)
 		add_child(g)
 		safehouse_guards.append({"node": g, "hp": 80.0})
 
@@ -317,9 +319,23 @@ func _spawn_safehouse_standoff_and_police() -> void:
 	var pres := load("res://assets/factory/characters/PoliceOfficer_CR.glb") as PackedScene
 	if pres != null:
 		var pm := pres.instantiate()
+		_clean_npc_rig(pm, "")
 		police_officer.add_child(pm)
 		police_anim = _find_anim(pm)
 	add_child(police_officer)
+
+func _clean_npc_rig(root_node: Node, keep_weapon: String) -> void:
+	const WEAPON_NAMES := ["AK", "GrenadeLauncher", "Knife_1", "Knife_2", "Pistol", "Revolver", "Revolver_Small", "RocketLauncher", "ShortCannon", "Shotgun", "Shovel", "SMG", "Sniper", "Sniper_2"]
+	_hide_npc_weapons(root_node, WEAPON_NAMES, keep_weapon)
+	var ap := _find_anim(root_node)
+	if ap != null and ap.has_animation("Idle"):
+		ap.play("Idle")
+
+func _hide_npc_weapons(n: Node, weapon_names: Array, keep_weapon: String) -> void:
+	if n is Node3D and weapon_names.has(n.name):
+		n.visible = (n.name == keep_weapon)
+	for c in n.get_children():
+		_hide_npc_weapons(c, weapon_names, keep_weapon)
 
 func _find_anim(n: Node) -> AnimationPlayer:
 	if n is AnimationPlayer:
